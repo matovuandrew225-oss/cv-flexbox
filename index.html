@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CV - Matovu Elia Andrew</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      padding: 20px; 
+      line-height: 1.6;
+    }
+
+    .cv-container {
+      display: flex;
+      flex-wrap: wrap;
+      max-width: 1000px;
+      margin: auto;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(0,0,0,0.15);
+    }
+
+    /* ===== Left Column ===== */
+    .left-column {
+      flex: 1 1 35%;
+      background: #0077b6;
+      color: white;
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    
+    }
+
+    .left-column img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 3px solid #fff;
+      box-shadow: 0 0 5px rgba(0,0,0,0.3);
+    }
+
+    .left-column h2 {
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .personal-info {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-align: left;
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .personal-info div {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 8px 10px;
+      border-radius: 5px;
+    }
+
+    /* ===== Right Column ===== */
+    .right-column {
+      flex: 1 1 65%;
+      padding: 30px;
+      background: #f9fcff;
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+
+    .section h2 {
+      background: #0077b6;
+      color: #fff;
+      padding: 8px 10px;
+      border-radius: 5px;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+
+    /* Qualifications using Flexbox */
+    .qualifications {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .qualification-card {
+      display: flex;
+      justify-content: space-between;
+      background: #e9f5ff;
+      padding: 10px 15px;
+      border-left: 5px solid #0077b6;
+      border-radius: 5px;
+      flex-wrap: wrap;
+    }
+
+    .qualification-card div {
+      flex: 1 1 45%;
+      margin-bottom: 5px;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .referees {
+      text-align: start;
+      font-style: italic;
+    }
+
+    /* ===== Responsive Design ====== */
+    @media (max-width: 768px) {
+      .cv-container {
+        flex-direction: column;
+      }
+      .left-column {
+        border-right: none;
+        border-bottom: 4px solid #004d73;
+      }
+      .left-column, .right-column {
+        flex: 1 1 100%;
+      }
+      .qualification-card {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cv-container">
+
+    <!-- LEFT COLUMN -->
+    <div class="left-column">
+      <img src="Untitled.jpg" alt="Profile Photo">
+      <h2>Matovu Elia Andrew</h2>
+
+      <div class="personal-info">
+        <div><strong>Personal Information</strong></div>
+        <div><strong>Phone:</strong> 0753536387</div>
+        <div><strong>Email:</strong> matovuandrew225@gmail.com</div>
+        <div><strong>Date of Birth:</strong> 6/6/2004</div>
+        <div><strong>Address:</strong> Muni University, Arua</div>
+        <div><strong>Nationality:</strong> Ugandan</div>
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="right-column">
+      <div class="section">
+        <h2>Career Objective</h2>
+        <p>
+          I am a student pursuing a Bachelor’s degree in Information Technology at Muni University.
+          I aim to apply my technical knowledge, creativity, and problem-solving skills to contribute effectively to the development
+          of innovative IT solutions and advance my career in the technology field.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Educational Qualifications</h2>
+        <div class="qualifications">
+          <div class="qualification-card">
+            <div><strong>Qualification:</strong> Bachelor of IT</div>
+            <div><strong>Institution:</strong> Muni University</div>
+            <div><strong>Year:</strong> 2023 – Present</div>
+            <div><strong>Award:</strong> Ongoing</div>
+          </div>
+
+          <div class="qualification-card">
+            <div><strong>Qualification:</strong> UACE</div>
+            <div><strong>Institution:</strong>Masaka Secondary School</div>
+            <div><strong>Year:</strong>2022 - 2023</div>
+            <div><strong>Award:</strong> Certificate</div>
+          </div>
+
+          <div class="qualification-card">
+            <div><strong>Qualification:</strong> UCE</div>
+            <div><strong>Institution:</strong>Masaka Secondary school</div>
+            <div><strong>Year:</strong>2018-2021</div>
+            <div><strong>Award:</strong> Certificate</div>
+          </div>
+
+          <div class="qualification-card">
+            <div><strong>Qualification:</strong> PLE</div>
+            <div><strong>Institution:</strong>UMAKA</div>
+            <div><strong>Year:</strong>2013-2017</div>
+            <div><strong>Award:</strong> Certificate</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Skills</h2>
+        <ul>
+          <li>Proficient in Microsoft Office Suite</li>
+          <li>Basic programming (HTML, CSS)</li>
+          <li>Hardware and software troubleshooting</li>
+          <li>Networking fundamentals</li>
+          <li>Excellent communication and teamwork</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Projects & Experience</h2>
+        <ul>
+          <li>Designed a responsive website using HTML and CSS.</li>
+          <li>Configured LAN networks in IT lab projects.</li>
+          <li>Created a student records database using SQL.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Personal Attributes</h2>
+        <ul>
+          <li>Reliable, hardworking, and eager to learn</li>
+          <li>Strong problem-solving skills</li>
+          <li>Time management and organizational skills</li>
+          <li>Adaptable and a team player</li>
+        </ul>
+      </div>
+
+      <div class="section referees">
+        <h2>Referees</h2>
+        <Ul>
+           <p><strong>Mr. John Peter</strong> – Lecturer, Muni University –  0771234567</p>
+        <p><strong>Ms. Sarah Namukasa</strong> – IT Specialist, Tech Solutions Ltd –  0789876543</p>
+        </Ul>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
